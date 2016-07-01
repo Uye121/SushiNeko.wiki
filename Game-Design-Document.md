@@ -27,7 +27,7 @@ The objective of this game is to have the cat snatch away the sashimi inside of 
 The game is a single player infinite runner game. There will be power-ups to increase the time and also bad sushis to decrease the timer. 
 
 #### Level Design
-[describe what a typical level or puzzle would look like]
+There will not be a level design.
 
 [Back to top ^](#)
 
@@ -36,10 +36,9 @@ The game is a single player infinite runner game. There will be power-ups to inc
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
-
+The main menu will be a screen covering parts of the game scene. The game scene will be a cat and a huge sushi tower.
 #### Controls/Input
-[describe the control scheme used in the game]
+The player controls the cat by taping the left and right side of the screen.
 
 #### Classes/SKS
 * Classes
