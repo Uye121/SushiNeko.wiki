@@ -24,7 +24,7 @@ Welcome to the SushiNeko wiki!
 The objective of this game is to have the cat snatch away the sashimi inside of the sushi and score as much point as possible.
 
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
+The game is a single player infinite runner game. There will be power-ups to increase the time and also bad sushis to decrease the timer. 
 
 #### Level Design
 [describe what a typical level or puzzle would look like]
