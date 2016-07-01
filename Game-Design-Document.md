@@ -21,7 +21,7 @@ Welcome to the SushiNeko wiki!
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
+The objective of this game is to have the cat snatch away the sashimi inside of the sushi and score as much point as possible.
 
 #### Gameplay Mechanics
 [detail the game mechanics, do not include anything about theme/artwork]
